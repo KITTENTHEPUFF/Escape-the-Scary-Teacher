@@ -1,0 +1,9 @@
+
+#runPauseMenu { position:absolute; inset:0; z-index:44; display:none; align-items:center; justify-content:center; background:rgba(2,5,17,.84); }
+#runPauseMenu.show { display:flex; }
+#runPauseMenu .pauseBox { width:min(460px,88%); padding:34px 28px; text-align:center; background:#10172b; border:3px solid #5ef2d6; box-shadow:10px 10px 0 #177d73; }
+#runPauseMenu h2 { margin:0 0 12px; color:white; font-size:30px; }
+#runPauseMenu p { color:#9ca8ce; margin:0 0 24px; font-size:13px; }
+#runPauseMenu button { display:block; width:100%; margin:14px 0; }
+#runPauseMenu #pauseLeave { background:#ff7f98; box-shadow:6px 6px 0 #87364e; }
+#settingsPanel.pauseSettingsOpen { z-index:55; }
