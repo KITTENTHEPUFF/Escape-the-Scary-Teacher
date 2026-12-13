@@ -1,6 +1,0 @@
-
-      #setupMapStep .setupMaps{max-height:280px;overflow-y:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:8px;align-content:start;}
-      #setupMapStep .setupMaps .mapButton{font-size:11px;min-width:0;white-space:normal;min-height:42px;}
-      #setupMapStep .survivalExclusiveMap{border-color:#5367a1;background:linear-gradient(135deg,#101a38,#242044);color:#cdefff;}
-      #setupMapStep .survivalExclusiveMap.selected{border-color:#7efcff;box-shadow:0 0 13px #53c9ff88;}
-    
