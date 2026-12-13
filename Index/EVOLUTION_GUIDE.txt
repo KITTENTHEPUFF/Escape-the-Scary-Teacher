@@ -1,0 +1,5 @@
+Solo Survival only; Weapon Evolutions enabled by default. Uncheck in Modifiers to disable. Wave progression resets each run. Stages 0–5: 0/1/2/3/4/5 completed waves. Each path enhances its own mechanics; no generic borrowed status effects. Polarious base magnetism is stronger even without evolutions. Live gameplay not verified.
+See GAME-REFERENCE.txt for all stages.
+Stage 5: eight selected weapons gain held-input full auto. Pulse Blaster and Fists use a 0.20s base cooldown; Echo Blaster retains its 0.32s base cooldown; the other five retain their 125% original fire rate. Existing signature bonuses remain. See the weapon reference for rounded cooldowns.
+
+Block Dropper gains full auto at Stage 3 (3 completed wave(s)), retaining its 0.4352s base cooldown through Stage 5.
